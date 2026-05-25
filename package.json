@@ -1,0 +1,11 @@
+{
+  "name": "logflow-sdk",
+  "version": "1.0.0",
+  "description": "SDK for sending logs to logflow",
+  "main": "src/index.js",
+  "scripts": {
+    "test": "node src/index.js"
+  },
+  "keywords": ["logging", "logflow"],
+  "license": "MIT"
+}
